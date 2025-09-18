@@ -2,8 +2,8 @@ package ru.yandex.practicum.work;
 
 public class WorkCalculator {
 
-    public int workingHours = 8;
-    String workerName;
+    private int workingHours = 8;
+    private String workerName;
     public double coefficient;
 
     public WorkCalculator(String newName) {
